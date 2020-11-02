@@ -1,6 +1,11 @@
 #include <iostream>
 #include "queue.h"
 
+/*
+the func will enter elements to the elements(array)
+input:q, newValue
+output:none
+*/
 void enqueue(queue* q, unsigned int newValue)
 {
 	queue* qe = q;
@@ -12,6 +17,10 @@ void enqueue(queue* q, unsigned int newValue)
 	
 }
 
+/* the func will get queue and "reset" it
+input:q
+output:none
+*/
 void initQueue(queue* q, unsigned int size)
 {	
 	queue* qe = q;
@@ -19,7 +28,11 @@ void initQueue(queue* q, unsigned int size)
 	qe->elements = new int[size];//like malloc
 }
 
-
+/*
+* the func will remove elements from the elements(array)
+* input: queue
+* output:int
+*/
 int dequeue(queue* q)
 {
 	queue* qe = q;
@@ -36,6 +49,11 @@ int dequeue(queue* q)
 	return 0;
 }
 
+
+/*the func will clean the queue
+* input: queue
+* output:none
+*/
 void cleanQueue(queue* q)
 {
 	queue* qe = q;
